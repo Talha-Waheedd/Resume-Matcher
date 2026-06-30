@@ -1,5 +1,22 @@
 # Resume Keyword Matcher
 
+![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)
+![spaCy](https://img.shields.io/badge/spaCy-3.0+-green.svg)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Deployed](https://img.shields.io/badge/Deployed-Streamlit_Cloud-brightgreen.svg)
+
+## 🌐 Live Demo
+Try the live app: [Resume Keyword Matcher](https://resume-matcher-m8a7ljoqdcthcxvbw3cy6k.streamlit.app/)
+
+---
+
+## 📸 Preview
+
+![Resume Keyword Matcher Dashboard](assets/screenshots/hero.png)
+
+# Resume Keyword Matcher
+
 A Streamlit web app that compares your resume against a job description, extracts skills and keywords, calculates a match percentage, and highlights missing keywords with actionable suggestions.
 
 ## Features
