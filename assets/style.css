@@ -1,0 +1,23 @@
+/* Corporate theme for Resume Keyword Matcher */
+.main-header {
+    color: #1a365d;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+.sub-header {
+    color: #2b6cb0;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+}
+[data-testid="stSidebar"] {
+    background-color: #f7fafc;
+}
+.stButton > button[kind="primary"] {
+    background-color: #2b6cb0;
+    border-color: #2b6cb0;
+}
+.stButton > button[kind="primary"]:hover {
+    background-color: #1a365d;
+    border-color: #1a365d;
+}

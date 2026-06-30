@@ -1,0 +1,29 @@
+Senior Python Developer
+
+SUMMARY
+Results-driven software engineer with 5+ years of experience building data pipelines,
+web applications, and machine learning solutions. Strong background in Python, SQL,
+and cloud technologies.
+
+SKILLS
+Python, SQL, Pandas, scikit-learn, Docker, AWS, Git, REST API, Agile, pytest, Streamlit
+
+EXPERIENCE
+Software Engineer | TechCorp Inc. | 2020 – Present
+- Built ETL pipelines using Python and Pandas processing 2M+ records daily
+- Deployed microservices on AWS using Docker and CI/CD with Jenkins
+- Developed REST APIs with FastAPI serving 10K requests per day
+- Collaborated in Agile/Scrum teams using Jira
+
+Junior Developer | DataStart LLC | 2018 – 2020
+- Created dashboards with Tableau and Power BI for executive reporting
+- Wrote SQL queries for PostgreSQL and MySQL databases
+- Automated testing with pytest reducing bugs by 30%
+
+EDUCATION
+Bachelor of Science in Computer Science
+State University | 2018
+
+PROJECTS
+- Resume Keyword Matcher: Streamlit app using NLP and TF-IDF matching
+- ML Classifier: scikit-learn model for customer churn prediction

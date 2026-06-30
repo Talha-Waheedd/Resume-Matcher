@@ -1,0 +1,28 @@
+Senior Python Developer — Remote
+
+About the Role
+We are seeking a Senior Python Developer to join our engineering team. You will design
+scalable backend systems, build data pipelines, and collaborate with cross-functional teams.
+
+Requirements
+- 5+ years of professional software development experience
+- Strong proficiency in Python, SQL, and REST API design
+- Experience with AWS, Docker, and CI/CD pipelines
+- Familiarity with Pandas, scikit-learn, and data processing
+- Experience with Agile/Scrum methodologies
+- Excellent communication and problem-solving skills
+- Bachelor's degree in Computer Science or related field
+
+Nice to Have
+- FastAPI or Django experience
+- Kubernetes and Terraform knowledge
+- Experience with Streamlit or data visualization tools
+- pytest and test-driven development
+- Machine learning project experience
+
+Responsibilities
+- Design and implement backend services in Python
+- Build and maintain ETL pipelines
+- Deploy applications using Docker on AWS
+- Participate in code reviews and Agile ceremonies
+- Mentor junior developers
